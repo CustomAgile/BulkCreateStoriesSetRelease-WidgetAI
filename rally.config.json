@@ -1,0 +1,8 @@
+{
+  "name": "Bulk Create Stories — Set Release",
+  "description": "Paste a list of story names, pick a release, and create them all at once.",
+  "sdk": "html",
+  "version": "0.1.0",
+  "bundleReact": false,
+  "build": 0
+}
